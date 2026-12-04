@@ -69,8 +69,8 @@ body {
 }
 .card-top { display: flex; justify-content: space-between; align-items: flex-start; }
 .card-matchup { font-size: 14px; font-weight: 500; color: #ffffff; }
-.card-play { font-size: 12px; color: #ff8c1a; font-weight: 500; opacity: 0.95; }
-.card-meta { font-size: 10px; color: #ffffff; opacity: 0.45; margin-top: 3px; }
+.card-play { font-size: 14px; color: #ff8c1a; font-weight: 500; opacity: 0.95; }
+.card-meta { font-size: 12px; color: #ffffff; opacity: 0.45; margin-top: 3px; }
 .card-right { text-align: right; }
 .note { font-size: 12px; opacity: 0.8; line-height: 1.5; margin: 8px 0; padding: 8px 12px; border-left: 3px solid #ff8c1a; }
 .empty { text-align: center; padding: 40px; opacity: 0.5; }
@@ -98,7 +98,7 @@ body {
 
 <div class="tab-bar" id="tab-bar">
   <div class="tab-off" data-tab="overview">Overview<span class="tab-sub">2026-27</span></div>
-  <div class="tab-off" data-tab="yesterday">Yesterday<span class="tab-sub">Wed, Dec 2</span></div>
+  <div class="tab-off" data-tab="yesterday">Yesterday<span class="tab-sub">no results yet</span></div>
   <div class="tab-on" data-tab="today">Today<span class="tab-sub">Thu, Dec 3</span></div>
 </div>
 
@@ -106,19 +106,18 @@ body {
   <div class="tab-content" id="tab-overview">
 <div class="tab-date">2026-27 season</div>
 <div class="hero"><div class="hero-label">Season units, every card play</div>
-<div><span class="bubble bub-hero bg-r">-1.00</span></div>
-<div class="hero-rec">0W-1L-0P &middot; 2 pending</div></div>
+<div><span class="bubble bub-hero bg-n">0.00</span></div>
+<div class="hero-rec">0W-0L-0P &middot; 2 pending</div></div>
 <div class="pnl-row">
 <div class="pnl-box"><div class="pnl-label">Spread</div><div><span class="bubble bub-lg bg-n">0.00</span></div><div class="pnl-rec">0W-0L-0P</div></div>
 <div class="pnl-box"><div class="pnl-label">Total</div><div><span class="bubble bub-lg bg-n">0.00</span></div><div class="pnl-rec">0W-0L-0P &middot; 2 pending</div></div>
-<div class="pnl-box"><div class="pnl-label">Forced</div><div><span class="bubble bub-lg bg-r">-1.00</span></div><div class="pnl-rec">0W-1L-0P</div></div>
+<div class="pnl-box"><div class="pnl-label">Forced</div><div><span class="bubble bub-lg bg-n">0.00</span></div><div class="pnl-rec">0W-0L-0P</div></div>
 </div>
 <div class="section-hdr"><span class="dot"></span>Units</div>
-<div class="chart-box"><svg viewBox="0 0 500 120" width="100%" role="img" aria-label="Cumulative units"><defs><clipPath id="ca"><rect x="0" y="0" width="500" height="10.0"/></clipPath><clipPath id="cb"><rect x="0" y="10.0" width="500" height="110.0"/></clipPath></defs><line x1="30" y1="102.0" x2="490" y2="102.0" stroke="rgba(255,255,255,0.08)" stroke-width="0.5" stroke-dasharray="2,3"/><text x="24" y="105.0" text-anchor="end" fill="rgba(255,255,255,0.3)" font-size="9" font-family="Oswald" font-weight="400">-1.0</text><line x1="30" y1="10.0" x2="490" y2="10.0" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/><text x="24" y="13.0" text-anchor="end" fill="rgba(255,255,255,0.5)" font-size="9" font-family="Oswald" font-weight="400">0</text><polygon points="260.0,102.0 260.0,10.0 260.0,10.0" clip-path="url(#ca)" fill="rgba(26,138,74,0.25)"/><polygon points="260.0,102.0 260.0,10.0 260.0,10.0" clip-path="url(#cb)" fill="rgba(192,57,43,0.2)"/><polyline points="260.0,102.0" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linejoin="round"/><circle cx="260.0" cy="102.0" r="3" fill="#ffffff"/><text x="260.0" y="118" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-size="8" font-family="Oswald" font-weight="400">12-01</text></svg></div>
+<div class="empty">No results yet</div>
   </div>
   <div class="tab-content" id="tab-yesterday">
-<div class="tab-date">Wednesday, December 2</div>
-<div class="empty">No play</div>
+<div class="tab-date">No results yet</div>
   </div>
   <div class="tab-content active" id="tab-today">
 <div class="tab-date">Thursday, December 3</div>
@@ -129,7 +128,7 @@ body {
 </div>
 
 <div class="footer">
-  All plays are 1 unit at the stamped price. 2026-27 season, from November 30, 2026.
+  All plays are 1 unit at the stamped price. 2026-27 season, from December 3, 2026.
   <br><br>
   For entertainment purposes only. Nothing on this site constitutes gambling advice, financial advice, or a recommendation to place any wager. All information is provided as-is with no guarantee of accuracy. Past performance does not predict future results. You are solely responsible for your own betting decisions. Please gamble responsibly. If you or someone you know has a gambling problem, call 1-800-GAMBLER.
   <br><br>
